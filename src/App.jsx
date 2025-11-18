@@ -921,7 +921,7 @@ const App = () => {
                       Combustibles PC SRL (Brandsen) | Petrocom S.A. (Tandil)
                     </p>
                     <div className="mt-4 flex justify-center space-x-4 text-sm">
-                      <span>🔗 bit.ly/penna-digital</span>
+                      <span>🔗 bit.ly/penna-agro</span>
                       <span>•</span>
                       <span>📅 Lanzamiento: enero 2026</span>
                     </div>
